@@ -5,5 +5,24 @@
 			"f\"\\u001b[33m${0:TEXT}\\u001b[0m\""
 		],
 		"description": "ansi byte code color formater \n [⬛: 30\n🟥:31\n🟩:32\n🟨:33\n🟦:34\n🟪:35\n🩵:36\n⬜:37]"
-}
+	},
+ 	"Section divider": {
+    	"prefix": "sect",
+		"body": "$LINE_COMMENT ----------------------------------------| ${0:HEAD_TEXT} |----------------------------------------",
+		"description": "Section header comment"
+	},
+	"File name": {
+		"prefix": "fname",
+		"body": "$TM_FILENAME",
+		"description": "Current file name (use fbase for no extension)"
+	},
+	"File base name": {
+		"prefix": "fbase",
+		"body": "$TM_FILENAME_BASE"
+	},
+	"Relative path": {
+		"prefix": "fpath",
+		"body": "$RELATIVE_FILEPATH",
+		"description": "Current file relative path"
+	}
 }

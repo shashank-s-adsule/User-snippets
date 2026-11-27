@@ -28,9 +28,9 @@
 	"python logger class": {
 	"prefix": "logger",
 	"body": [
-		"import logging\n",
+		"import logging, os, time\n",
 		"class LOGGER:",
-		"\t'''\n\tImport: use `import logging` at head of file\n\tUse:\t`with LOGGER() as LOG:`  then LOG.info / LOG.debug / LOG.warn / LOG.error / LOG.crit(\"msg\")\n\tWrites:  ./logs/<script>_logs.log and prints the time taken when the block ends.\n\tNote:   the msg value does't take and binary/ASCII or escape charaters  value paratmeter\n\t'''",
+		"\t'''\n\tImport: use `import logging` at head of file\n\tUse:\t`with LOGGER() as LOG:`  then LOG.info / LOG.debug / LOG.warn / LOG.error / LOG.crit(\"msg\")\n\tWrites:  ./logs/<script>_logs.log and prints the time taken when the block ends.\n\tNote:   the msg value does't take and binary/ASCII or escape charaters  value paratmeter\n\tExample:\n\t\twith LOGGER() as LOG:\n\t\t\tLOG.info(f\"hi {name}\") \n\t'''",
 		"    def __init__(self):",
 		"        os.makedirs(\"./logs\",exist_ok=True)",
 		"        logging.basicConfig(filemode=\"w\",filename=f\"./logs/{os.path.basename(__file__)[:-3]}_logs.log\",level=logging.DEBUG,format=\"%(asctime)s [%(levelname)s]:\\t %(message)s\",datefmt=\"%d/%m/%Y %H:%M:%S\")",
